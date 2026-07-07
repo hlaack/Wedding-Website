@@ -1071,10 +1071,20 @@ div.rsvp_mult_family_select_region input:focus {
 	box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px, rgba(0, 0, 0, 0.23) 0px 3px 6px;
 }
 
-.registry_grid_container img {
+.registry_grid_container > img,
+.registry_grid_container > a {
 	grid-row: 1 / 3;
 	margin: auto;
-	/* padding: 16px; */
+	display: block;
+}
+
+.registry_grid_container > a {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.registry_grid_container img {
 	border-radius: 16px;
 	box-shadow: var(--box-shadow);
 }
