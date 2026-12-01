@@ -1247,6 +1247,38 @@ div.rsvp_mult_family_select_region input:focus {
 }
 
 /* ======================================================================= */
+/* RSVP DEMO NOTICE (static GitHub Pages copy only) */
+/* ======================================================================= */
+
+.demo_notice {
+	box-sizing: border-box;
+	width: calc(100% - 32px);
+	max-width: 60ch;
+	margin: 16px auto;
+	padding: 12px 16px;
+	border: 2px dashed var(--black_olive);
+	border-radius: 8px;
+	background-color: var(--flax);
+}
+
+.demo_notice p {
+	margin: 4px 0;
+	line-height: 1.4;
+	text-align: center;
+}
+
+.demo_notice strong,
+.demo_notice code {
+	font-weight: bold;
+}
+
+.demo_notice code {
+	padding: 0 4px;
+	border-radius: 4px;
+	background-color: var(--cream);
+}
+
+/* ======================================================================= */
 /* DARK MODE MEDIA QUERIES */
 /* ======================================================================= */
 

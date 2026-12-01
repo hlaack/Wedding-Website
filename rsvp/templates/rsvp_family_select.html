@@ -48,6 +48,7 @@
 
         {% load static %}
         <script src="{% static 'script.js' %}"></script>
+        {% if demo_mode %}<script src="{% static 'rsvp_demo.js' %}"></script>{% endif %}
 
         <div class="rsvp_content">
 
